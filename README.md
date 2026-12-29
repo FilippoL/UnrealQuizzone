@@ -4,7 +4,7 @@ A quiz game made in Unreal Engine 4.27 with Blueprints and UMG widgets.
 
 ## Status
 
-A small project from 2021-2022, not maintained.
+A small, old project from 2021-2022, not maintained.
 
 ## Running it
 
